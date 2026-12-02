@@ -165,6 +165,9 @@ if (field) {
 }
 
 function animateField(field, canvas, context, toggle) {
+  const palette = getComputedStyle(field);
+  const dark = palette.getPropertyValue("--forest").trim();
+  const light = palette.getPropertyValue("--sage").trim();
   const anchors = [
     [.19, .45, 4], [.32, .24, 5], [.52, .17, 7], [.72, .27, 4], [.81, .47, 6],
     [.7, .64, 4], [.48, .73, 6], [.28, .67, 4], [.44, .44, 9], [.63, .49, 5],
@@ -201,18 +204,18 @@ function animateField(field, canvas, context, toggle) {
       context.beginPath();
       context.moveTo(points[from][0], points[from][1]);
       context.lineTo(points[to][0], points[to][1]);
-      context.strokeStyle = from === 8 || to === 8 ? "#c9efab73" : "#b4e2bf40";
+      context.strokeStyle = from === 8 || to === 8 ? light + "85" : light + "45";
       context.lineWidth = 1;
       context.stroke();
     }
     points.forEach(([x, y, radius], index) => {
       context.beginPath();
       context.arc(x, y, radius + 6, 0, Math.PI * 2);
-      context.fillStyle = index === 8 ? "#d9f89f37" : "#bfe5ae24";
+      context.fillStyle = index === 8 ? light + "40" : light + "28";
       context.fill();
       context.beginPath();
       context.arc(x, y, radius, 0, Math.PI * 2);
-      context.fillStyle = index === 8 ? "#e6fbb2" : index % 2 === 0 ? "#cbecb4" : "#a5cdb1";
+      context.fillStyle = index === 8 ? light : light + (index % 2 === 0 ? "de" : "b5");
       context.fill();
     });
   }
@@ -249,19 +252,20 @@ function animateField(field, canvas, context, toggle) {
     const background = backdrop.getContext("2d");
     background.scale(ratio, ratio);
     const wash = background.createRadialGradient(width * .46, height * .43, 0, width * .46, height * .43, width * .7);
-    wash.addColorStop(0, "#416c53");
-    wash.addColorStop(.64, "#284e40");
-    wash.addColorStop(1, "#1c3e37");
+    background.fillStyle = dark;
+    background.fillRect(0, 0, width, height);
+    wash.addColorStop(0, light + "30");
+    wash.addColorStop(1, light + "00");
     background.fillStyle = wash;
     background.fillRect(0, 0, width, height);
-    background.fillStyle = "#d4e9cb24";
+    background.fillStyle = light + "24";
     for (let x = 20; x < width; x += 17) {
       for (let y = 16; y < height; y += 17) background.fillRect(x, y, 1, 1);
     }
     for (const ring of [.14, .22, .30, .38, .46]) {
       background.beginPath();
       background.ellipse(width * .49, height * .45, width * ring, height * ring * .88, 0, 0, Math.PI * 2);
-      background.strokeStyle = "#d3ebd12c";
+      background.strokeStyle = light + "33";
       background.lineWidth = 1;
       background.stroke();
     }

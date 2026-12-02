@@ -6,8 +6,8 @@
   <meta name="description" content="Пространство для встреч, практики и расстановок">
   <meta name="robots" content="noindex, nofollow">
   <title>Главная — rasstanovka.today</title>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=20261202-2">
+  <script defer src="app.js?v=20261202-2"></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
@@ -18,6 +18,7 @@
       <a href="index.html#community">О сообществе</a>
       <a href="events.html">Мероприятия</a>
       <a href="rental.html">Аренда залов</a>
+      <a href="https://vk.com/albums-164301594">Фото</a>
     </nav>
     <a class="header-contact" href="#contacts">Контакты</a>
   </div>
@@ -28,7 +29,11 @@
     <a class="address" href="rental.html#directions"><i class="pin" aria-hidden="true"></i> Санкт-Петербург, Розенштейна, 21</a>
     <h1 id="heading">Пространство для встреч, практики <em>и расстановок</em></h1>
     <p>Открытая площадка для тех, кто хочет познакомиться с расстановками, углубить практику или провести свою группу.</p>
-    <div class="actions"><a class="button" href="#calendar">Посмотреть афишу</a><a class="button outline" href="https://t.me/RT_administratori">Написать организаторам</a></div>
+    <div class="actions">
+      <a class="button" href="https://t.me/RT_administratori">Написать организаторам</a>
+      <a class="button outline" href="#community">Посмотреть форматы</a>
+      <a class="hero-calendar-link" href="#calendar">Посмотреть афишу</a>
+    </div>
     <div class="facts"><span><strong>8+</strong> лет работы</span><span><strong>1000+</strong> клиентов</span></div>
   </div>
   <figure class="field">
@@ -36,42 +41,88 @@
     <figcaption><span>Поле расстановки</span><button type="button" class="motion" data-paused="false" hidden aria-label="Остановить анимацию" title="Остановить анимацию"><i aria-hidden="true"></i></button></figcaption>
   </figure>
 </section>
-<section class="schedule" id="calendar">
-  <div class="wrap schedule-layout">
-    <div class="schedule-copy">
-      <h2>Афиша встреч</h2>
-      <p>Выберите отмеченную дату, чтобы посмотреть встречи на этот день.</p>
-      <a class="button" href="events.html">Все мероприятия</a>
-    </div>
-    <div class="calendar" aria-label="Календарь мероприятий">
-      <div class="calendar-head"><h3 data-month aria-live="polite"></h3><div class="calendar-controls"><button type="button" data-month-step="-1" aria-label="Предыдущий месяц"><i></i></button><button type="button" data-month-step="1" aria-label="Следующий месяц"><i></i></button></div></div>
-      <div class="week" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
-      <div class="days" data-days></div>
-      <p class="calendar-note" aria-live="polite"><i aria-hidden="true"></i><span>Демонстрационные даты</span></p>
+<section class="community" id="community" aria-labelledby="formats-heading">
+  <div class="wrap section">
+    <h2 class="section-title" id="formats-heading">Форматы для работы,<br> обучения и исследования</h2>
+    <div class="formats">
+      <article><h3>Расстановки</h3><p>Клиентские группы и индивидуальные встречи с ведущими разных школ.</p><a href="events.html?format=group">Смотреть в афише</a></article>
+      <article><h3>Семинары и мастерские</h3><p>Встречи, где можно изучать подходы, задавать вопросы и применять знания на практике.</p><a href="events.html?format=workshop">Смотреть в афише</a></article>
+      <article><h3>Лекции и группы практики</h3><p>Открытые лекции для знакомства с методом и встречи для тех, кто уже обучается.</p><a href="events.html?format=lecture">Смотреть в афише</a></article>
+      <article><h3>Интервизии и супервизии</h3><p>Профессиональный обмен, обсуждение опыта и разбор вопросов практики.</p><a href="events.html?format=peer">Смотреть в афише</a></article>
     </div>
   </div>
 </section>
-<section class="wrap section" id="community">
-  <h2 class="section-title">Форматы для работы,<br> обучения и практики</h2>
-  <div class="formats">
-    <article><h3>Расстановки</h3><p>Клиентские группы и индивидуальные встречи с ведущими разных школ.</p><a href="events.html?format=group">Смотреть в афише</a></article>
-    <article><h3>Семинары и мастерские</h3><p>Встречи, где можно изучать подходы, задавать вопросы и применять знания на практике.</p><a href="events.html?format=workshop">Смотреть в афише</a></article>
-    <article><h3>Лекции и группы практики</h3><p>Открытые лекции для знакомства с методом и встречи для тех, кто уже обучается.</p><a href="events.html?format=lecture">Смотреть в афише</a></article>
-    <article><h3>Интервизии и супервизии</h3><p>Профессиональный обмен, обсуждение опыта и разбор вопросов практики.</p><a href="events.html?format=peer">Смотреть в афише</a></article>
-  </div>
-</section>
-<section class="venue">
+<section class="venue" aria-labelledby="venue-heading">
   <div class="wrap venue-inner">
     <img src="assets/r21-group.webp" width="422" height="564" alt="Участники встречи сидят в кругу в зале R21" loading="lazy">
-    <div><h2>Зал для группы, мастерской или супервизии</h2><p>Два зала на Розенштейна, 21. Выберите пространство для встречи, семинара, занятия йогой или танцами.</p><a class="button" href="rental.html">Посмотреть залы</a></div>
+    <div>
+      <h2 id="venue-heading">Зал для группы, мастерской или супервизии</h2>
+      <p>Два зала на Розенштейна, 21 для профессиональных встреч и исследовательской работы.</p>
+      <ul class="venue-list">
+        <li>Семинары и мастерские</li>
+        <li>Группы практики</li>
+        <li>Интервизии и супервизии</li>
+        <li>Исследовательские лаборатории</li>
+      </ul>
+      <div class="actions">
+        <a class="button" href="rental.html">Посмотреть залы</a>
+        <a class="button outline" href="https://t.me/RT_administratori">Обсудить аренду</a>
+      </div>
+    </div>
   </div>
 </section>
-<section class="wrap section faq">
-  <h2>Что важно знать заранее</h2>
-  <details><summary>Можно ли прийти впервые?</summary><p>Да. Посмотрите открытые лекции и группы в афише. Организаторы подскажут, с какого формата можно начать.</p></details>
-  <details><summary>В каком качестве можно участвовать?</summary><p>В зависимости от встречи можно прийти как клиент, заместитель или наблюдатель. Уточните доступные роли у организаторов.</p></details>
-  <details><summary>Можно ли провести свой семинар или группу?</summary><p>Да, пространство предлагает почасовую аренду. Площади, цены и оборудование есть на странице <a href="rental.html">«Аренда залов»</a>.</p></details>
-  <details><summary>Где посмотреть ближайшие мероприятия?</summary><p>Актуальное расписание доступно на <a href="https://rasstanovka.today/meropriatia">действующем сайте центра</a>.</p></details>
+<section class="participation" aria-labelledby="participation-heading">
+  <div class="wrap section participation-layout">
+    <div>
+      <h2 id="participation-heading">Подходящее пространство для своей задачи</h2>
+      <p>В нашем пространстве можно познакомиться с методом, углубить практику или собрать свою группу.</p>
+    </div>
+    <dl class="participation-options">
+      <div>
+        <dt><a href="events.html?format=group">Прийти на расстановку</a></dt>
+        <dd>Выберите клиентскую группу или индивидуальную встречу под свой запрос.</dd>
+      </div>
+      <div>
+        <dt><a href="#calendar">Познакомиться с методом или продолжить практику</a></dt>
+        <dd>Приходите на открытую лекцию, семинар, мастерскую или в группу практики.</dd>
+      </div>
+      <div>
+        <dt><a href="rental.html">Провести свою встречу</a></dt>
+        <dd>Обсудите аренду зала для профессиональной или исследовательской работы.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+<section class="schedule" aria-labelledby="meeting-heading">
+  <div class="wrap section schedule-layout">
+    <div class="schedule-copy">
+      <h2 id="meeting-heading">Два шага до&nbsp;встречи</h2>
+      <p>Организаторы помогут подобрать встречу или зал под вашу задачу.</p>
+    </div>
+    <ol class="meeting-steps">
+      <li><h3>Опишите задачу</h3><p>Расскажите, хотите ли вы прийти на мероприятие, поработать индивидуально или арендовать зал.</p><a href="https://t.me/RT_administratori">Написать организаторам</a></li>
+      <li><h3>Выберите формат</h3><p>Организаторы подскажут подходящее направление и уточнят, как присоединиться.</p><a href="#community">Посмотреть форматы</a></li>
+    </ol>
+    <div class="calendar-panel" id="calendar">
+      <h3>Афиша встреч</h3>
+      <p>Выберите отмеченную дату, чтобы посмотреть встречи на этот день.</p>
+      <div class="calendar" aria-label="Календарь мероприятий">
+        <div class="calendar-head"><h4 data-month aria-live="polite"></h4><div class="calendar-controls"><button type="button" data-month-step="-1" aria-label="Предыдущий месяц"><i></i></button><button type="button" data-month-step="1" aria-label="Следующий месяц"><i></i></button></div></div>
+        <div class="week" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+        <div class="days" data-days></div>
+        <p class="calendar-note" aria-live="polite"><i aria-hidden="true"></i><span>Демонстрационные даты</span></p>
+      </div>
+      <a class="text-link" href="events.html">Все мероприятия</a>
+    </div>
+  </div>
+</section>
+<section class="wrap section faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading">Что важно знать заранее</h2>
+  <details><summary>Что проходит на площадке rasstanovka.today?</summary><p>Расстановочные группы и индивидуальные встречи, семинары, мастерские, открытые лекции, группы практики, интервизии и супервизии. <a href="#community">Посмотреть форматы</a>.</p></details>
+  <details><summary>Можно ли прийти на мероприятие, если я не расстановщик?</summary><p>Да. Начать можно с открытой лекции или встречи для новичков. В группах, в зависимости от формата, можно участвовать как клиент, заместитель или наблюдатель.</p></details>
+  <details><summary>Какие виды расстановок здесь проходят?</summary><p>Ведущие разных школ проводят семейные, структурные и организационные расстановки. Доступны групповые и индивидуальные форматы.</p></details>
+  <details><summary>Можно ли провести здесь свой семинар или группу?</summary><p>Да, пространство предлагает почасовую аренду. Площади, цены и оборудование есть на странице <a href="rental.html">«Аренда залов»</a>.</p></details>
+  <details><summary>Как узнать о ближайших мероприятиях?</summary><p>Для знакомства с прототипом используйте <a href="#calendar">календарь на этой странице</a>. Актуальное расписание доступно на <a href="https://rasstanovka.today/meropriatia">действующем сайте центра</a>.</p></details>
 </section>
 </main>
 <footer id="contacts">
