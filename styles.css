@@ -19,8 +19,8 @@
   --ink: var(--forest);
   --muted: color-mix(in srgb, var(--forest) 83%, var(--white));
   --line: color-mix(in srgb, var(--forest) 25%, var(--sage));
-  --control-line: color-mix(in srgb, var(--forest) 56%, var(--sage));
-  --dark-line: color-mix(in srgb, var(--sage) 40%, var(--forest));
+  --control-line: color-mix(in srgb, var(--forest) 60%, var(--sage));
+  --dark-line: color-mix(in srgb, var(--sage) 50%, var(--forest));
   --width: 1280px;
 }
 * { box-sizing: border-box; }
