@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Пространство для встреч, практики и расстановок">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Главная — rasstanovka.today</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="rasstanovka.today — главная"><span class="monogram" aria-hidden="true">R</span>rasstanovka.today</a>
+    <nav aria-label="Основное меню">
+      <a href="index.html#community">О сообществе</a>
+      <a href="events.html">Мероприятия</a>
+      <a href="rental.html">Аренда залов</a>
+    </nav>
+    <a class="header-contact" href="#contacts">Контакты</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="heading">
+  <div class="hero-copy">
+    <a class="address" href="rental.html#directions"><i class="pin" aria-hidden="true"></i> Санкт-Петербург, Розенштейна, 21</a>
+    <h1 id="heading">Пространство для встреч, практики <em>и расстановок</em></h1>
+    <p>Открытая площадка для тех, кто хочет познакомиться с расстановками, углубить практику или провести свою группу.</p>
+    <div class="actions"><a class="button" href="#calendar">Посмотреть афишу</a><a class="button outline" href="https://t.me/RT_administratori">Написать организаторам</a></div>
+    <div class="facts"><span><strong>8+</strong> лет работы</span><span><strong>1000+</strong> клиентов</span></div>
+  </div>
+  <figure class="field">
+    <canvas aria-hidden="true"></canvas>
+    <figcaption><span>Поле расстановки</span><button type="button" class="motion" data-paused="false" hidden aria-label="Остановить анимацию" title="Остановить анимацию"><i aria-hidden="true"></i></button></figcaption>
+  </figure>
+</section>
+<section class="schedule" id="calendar">
+  <div class="wrap schedule-layout">
+    <div class="schedule-copy">
+      <h2>Афиша встреч</h2>
+      <p>Выберите отмеченную дату, чтобы посмотреть встречи на этот день.</p>
+      <a class="button" href="events.html">Все мероприятия</a>
+    </div>
+    <div class="calendar" aria-label="Календарь мероприятий">
+      <div class="calendar-head"><h3 data-month aria-live="polite"></h3><div class="calendar-controls"><button type="button" data-month-step="-1" aria-label="Предыдущий месяц"><i></i></button><button type="button" data-month-step="1" aria-label="Следующий месяц"><i></i></button></div></div>
+      <div class="week" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+      <div class="days" data-days></div>
+      <p class="calendar-note" aria-live="polite"><i aria-hidden="true"></i><span>Демонстрационные даты</span></p>
+    </div>
+  </div>
+</section>
+<section class="wrap section" id="community">
+  <h2 class="section-title">Форматы для работы,<br> обучения и практики</h2>
+  <div class="formats">
+    <article><h3>Расстановки</h3><p>Клиентские группы и индивидуальные встречи с ведущими разных школ.</p><a href="events.html?format=group">Смотреть в афише</a></article>
+    <article><h3>Семинары и мастерские</h3><p>Встречи, где можно изучать подходы, задавать вопросы и применять знания на практике.</p><a href="events.html?format=workshop">Смотреть в афише</a></article>
+    <article><h3>Лекции и группы практики</h3><p>Открытые лекции для знакомства с методом и встречи для тех, кто уже обучается.</p><a href="events.html?format=lecture">Смотреть в афише</a></article>
+    <article><h3>Интервизии и супервизии</h3><p>Профессиональный обмен, обсуждение опыта и разбор вопросов практики.</p><a href="events.html?format=peer">Смотреть в афише</a></article>
+  </div>
+</section>
+<section class="venue">
+  <div class="wrap venue-inner">
+    <img src="assets/r21-group.webp" width="422" height="564" alt="Участники встречи сидят в кругу в зале R21" loading="lazy">
+    <div><h2>Зал для группы, мастерской или супервизии</h2><p>Два зала на Розенштейна, 21. Выберите пространство для встречи, семинара, занятия йогой или танцами.</p><a class="button" href="rental.html">Посмотреть залы</a></div>
+  </div>
+</section>
+<section class="wrap section faq">
+  <h2>Что важно знать заранее</h2>
+  <details><summary>Можно ли прийти впервые?</summary><p>Да. Посмотрите открытые лекции и группы в афише. Организаторы подскажут, с какого формата можно начать.</p></details>
+  <details><summary>В каком качестве можно участвовать?</summary><p>В зависимости от встречи можно прийти как клиент, заместитель или наблюдатель. Уточните доступные роли у организаторов.</p></details>
+  <details><summary>Можно ли провести свой семинар или группу?</summary><p>Да, пространство предлагает почасовую аренду. Площади, цены и оборудование есть на странице <a href="rental.html">«Аренда залов»</a>.</p></details>
+  <details><summary>Где посмотреть ближайшие мероприятия?</summary><p>Актуальное расписание доступно на <a href="https://rasstanovka.today/meropriatia">действующем сайте центра</a>.</p></details>
+</section>
+</main>
+<footer id="contacts">
+  <div class="wrap footer-inner">
+    <div><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">R</span>rasstanovka.today</a><p>Пространство для встреч и практики</p></div>
+    <div><h2>Контакты</h2><a href="tel:+79992440461">+7 (999) 244-04-61</a><a href="mailto:info@rasstanovka.today">info@rasstanovka.today</a></div>
+    <div><h2>Организаторы</h2><a href="https://t.me/RT_administratori">Telegram</a><a href="https://vk.ru/rasstanovka.today">ВКонтакте</a></div>
+    <div><h2>Адрес</h2><a href="rental.html#directions">Санкт-Петербург,<br> Розенштейна, 21, 5 этаж</a></div>
+  </div>
+</footer>
+</body>
+</html>
